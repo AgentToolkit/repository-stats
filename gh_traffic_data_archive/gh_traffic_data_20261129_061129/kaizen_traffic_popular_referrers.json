@@ -1,0 +1,52 @@
+[
+  {
+    "referrer": "Google",
+    "count": 26,
+    "uniques": 17
+  },
+  {
+    "referrer": "github.com",
+    "count": 21,
+    "uniques": 10
+  },
+  {
+    "referrer": "Bing",
+    "count": 19,
+    "uniques": 9
+  },
+  {
+    "referrer": "linkedin.com",
+    "count": 13,
+    "uniques": 13
+  },
+  {
+    "referrer": "teams.public.onecdn.static.microsoft",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "referrer": "agenttoolkit.github.io",
+    "count": 4,
+    "uniques": 3
+  },
+  {
+    "referrer": "huggingface.co",
+    "count": 4,
+    "uniques": 1
+  },
+  {
+    "referrer": "pypi.org",
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "referrer": "markdownlivepreview.com",
+    "count": 2,
+    "uniques": 1
+  },
+  {
+    "referrer": "com.linkedin.android",
+    "count": 1,
+    "uniques": 1
+  }
+]

@@ -2,8 +2,8 @@
   {
     "path": "/AgentToolkit/toolguard",
     "title": "Overview",
-    "count": 27,
-    "uniques": 19
+    "count": 25,
+    "uniques": 18
   },
   {
     "path": "/AgentToolkit/toolguard/blob/main/docs/gen_spec_v2_usage.md",
@@ -14,6 +14,12 @@
   {
     "path": "/AgentToolkit/toolguard/commits",
     "title": "/commits",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/toolguard/tree/main",
+    "title": "/tree/main",
     "count": 1,
     "uniques": 1
   }
