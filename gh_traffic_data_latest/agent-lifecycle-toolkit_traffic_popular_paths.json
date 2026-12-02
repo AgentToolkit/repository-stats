@@ -2,8 +2,8 @@
   {
     "path": "/AgentToolkit/altk-boost",
     "title": "Overview",
-    "count": 10,
-    "uniques": 8
+    "count": 11,
+    "uniques": 9
   },
   {
     "path": "/AgentToolkit/altk-boost/tree/main/altk/pre_tool/refraction",
@@ -48,14 +48,14 @@
     "uniques": 1
   },
   {
-    "path": "/AgentToolkit/altk-boost/issues/80",
-    "title": "/issues/80",
+    "path": "/AgentToolkit/altk-boost/issues/65",
+    "title": "/issues/65",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/AgentToolkit/altk-boost/tree/main/altk",
-    "title": "/tree/main/altk",
+    "path": "/AgentToolkit/altk-boost/issues/80",
+    "title": "/issues/80",
     "count": 1,
     "uniques": 1
   }
