@@ -1,20 +1,20 @@
 # GitHub Traffic Data Summary
 
-**Retrieved:** 2026-12-05 06:36:24 UTC
+**Retrieved:** 2026-12-06 06:22:55 UTC
 **Data Period:** Last 14 days (as of retrieval time)
 
 ---
 
 ## Page Views
 
-- **Total Views:** 30
-- **Total Unique Visitors:** 19
+- **Total Views:** 32
+- **Total Unique Visitors:** 20
 - **Days Tracked:** 14
 - **Peak Day:** 2026-12-04T00:00:00Z (7 views)
 
 ## Repository Clones
 
-- **Total Clones:** 36
+- **Total Clones:** 34
 - **Total Unique Cloners:** 30
 - **Days Tracked:** 14
 - **Peak Day:** 2026-11-24T00:00:00Z (8 clones)
@@ -22,7 +22,7 @@
 ## Popular Paths
 
 1. `/AgentToolkit/toolguard` - Overview
-   - Views: 22 | Uniques: 17
+   - Views: 24 | Uniques: 18
 2. `/AgentToolkit/toolguard/issues` - /issues
    - Views: 2 | Uniques: 1
 3. `/AgentToolkit/toolguard/blob/main/docs/gen_spec_v2_usage.md` - /blob/main/docs/gen_spec_v2_usage.md
@@ -41,9 +41,9 @@
 ## Popular Referrers
 
 1. `Google`
-   - Views: 8 | Uniques: 8
+   - Views: 7 | Uniques: 7
 2. `chatgpt.com`
-   - Views: 4 | Uniques: 1
+   - Views: 5 | Uniques: 2
 3. `github.com`
    - Views: 1 | Uniques: 1
 4. `langflow.org`
