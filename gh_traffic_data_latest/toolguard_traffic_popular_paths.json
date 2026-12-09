@@ -2,7 +2,7 @@
   {
     "path": "/AgentToolkit/toolguard",
     "title": "Overview",
-    "count": 29,
+    "count": 30,
     "uniques": 20
   },
   {
@@ -26,6 +26,12 @@
   {
     "path": "/AgentToolkit/toolguard/commits/main",
     "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/toolguard/issues/20",
+    "title": "/issues/20",
     "count": 1,
     "uniques": 1
   },

@@ -1,28 +1,28 @@
 # GitHub Traffic Data Summary
 
-**Retrieved:** 2026-12-08 10:12:06 UTC
+**Retrieved:** 2026-12-09 10:12:49 UTC
 **Data Period:** Last 14 days (as of retrieval time)
 
 ---
 
 ## Page Views
 
-- **Total Views:** 21
-- **Total Unique Visitors:** 9
+- **Total Views:** 20
+- **Total Unique Visitors:** 8
 - **Days Tracked:** 14
 - **Peak Day:** 2026-12-04T00:00:00Z (9 views)
 
 ## Repository Clones
 
-- **Total Clones:** 24
-- **Total Unique Cloners:** 21
+- **Total Clones:** 19
+- **Total Unique Cloners:** 17
 - **Days Tracked:** 14
-- **Peak Day:** 2026-11-24T00:00:00Z (5 clones)
+- **Peak Day:** 2026-12-06T00:00:00Z (4 clones)
 
 ## Popular Paths
 
 1. `/AgentToolkit/agent-mentor` - Overview
-   - Views: 8 | Uniques: 5
+   - Views: 7 | Uniques: 4
 2. `/AgentToolkit/agent-mentor/tree/main/src/analytics/plugins/semantic-feature-analysis` - /tree/main/src/analytics/plugins/semantic-feature-analysis
    - Views: 3 | Uniques: 2
 3. `/AgentToolkit/agent-mentor/blob/main/LICENSE` - /blob/main/LICENSE
