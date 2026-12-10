@@ -1,0 +1,62 @@
+[
+  {
+    "path": "/AgentToolkit/altk-boost",
+    "title": "Overview",
+    "count": 20,
+    "uniques": 16
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/tree/main/altk/pre_tool/refraction",
+    "title": "/tree/main/altk/pre_tool/refraction",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/tree/main/altk/pre_llm/spotlight",
+    "title": "/tree/main/altk/pre_llm/spotlight",
+    "count": 2,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/CHANGELOG.md",
+    "title": "/blob/main/CHANGELOG.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/CONTRIBUTING.md",
+    "title": "/blob/main/CONTRIBUTING.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/altk/pre_llm/spotlight/spotlight.py",
+    "title": "/blob/main/altk/pre_llm/spotlight/spotlight.py",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/docs/concepts/components/tool-enrichment.md",
+    "title": "/blob/main/docs/concepts/components/tool-enrichment.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/docs/concepts/lifecycle.md",
+    "title": "/blob/main/docs/concepts/lifecycle.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/docs/index.md",
+    "title": "/blob/main/docs/index.md",
+    "count": 1,
+    "uniques": 1
+  }
+]
