@@ -2,8 +2,8 @@
   {
     "path": "/AgentToolkit/toolguard",
     "title": "Overview",
-    "count": 29,
-    "uniques": 19
+    "count": 35,
+    "uniques": 24
   },
   {
     "path": "/AgentToolkit/toolguard/issues",
@@ -44,12 +44,6 @@
   {
     "path": "/AgentToolkit/toolguard/pulls",
     "title": "/pulls",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/AgentToolkit/toolguard/tree/main",
-    "title": "/tree/main",
     "count": 1,
     "uniques": 1
   }

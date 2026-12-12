@@ -1,18 +1,23 @@
 [
   {
     "referrer": "Google",
-    "count": 19,
-    "uniques": 13
+    "count": 22,
+    "uniques": 16
   },
   {
     "referrer": "github.com",
-    "count": 17,
-    "uniques": 9
+    "count": 18,
+    "uniques": 10
   },
   {
     "referrer": "Bing",
     "count": 9,
-    "uniques": 8
+    "uniques": 7
+  },
+  {
+    "referrer": "agenttoolkit.github.io",
+    "count": 7,
+    "uniques": 4
   },
   {
     "referrer": "huggingface.co",
@@ -20,17 +25,7 @@
     "uniques": 2
   },
   {
-    "referrer": "agenttoolkit.github.io",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "referrer": "ibm.com",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "referrer": "pypi.org",
     "count": 2,
     "uniques": 2
   },
@@ -41,11 +36,6 @@
   },
   {
     "referrer": "Baidu",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "referrer": "linkedin.com",
     "count": 1,
     "uniques": 1
   }

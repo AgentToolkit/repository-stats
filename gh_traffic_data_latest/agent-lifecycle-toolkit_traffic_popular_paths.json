@@ -2,12 +2,24 @@
   {
     "path": "/AgentToolkit/altk-boost",
     "title": "Overview",
-    "count": 20,
-    "uniques": 16
+    "count": 17,
+    "uniques": 13
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/tree/main",
+    "title": "/tree/main",
+    "count": 7,
+    "uniques": 4
   },
   {
     "path": "/AgentToolkit/altk-boost/blob/main/CONTRIBUTING.md",
     "title": "/blob/main/CONTRIBUTING.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/tree/main/altk/post_tool/silent_review",
+    "title": "/tree/main/altk/post_tool/silent_review",
     "count": 2,
     "uniques": 2
   },
@@ -18,20 +30,20 @@
     "uniques": 2
   },
   {
+    "path": "/AgentToolkit/altk-boost/tree/main/altk/pre_tool/sparc",
+    "title": "/tree/main/altk/pre_tool/sparc",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 2,
+    "uniques": 1
+  },
+  {
     "path": "/AgentToolkit/altk-boost/issues",
     "title": "/issues",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/AgentToolkit/altk-boost/tree/main",
-    "title": "/tree/main",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/AgentToolkit/altk-boost/tree/main/altk/pre_llm/spotlight",
-    "title": "/tree/main/altk/pre_llm/spotlight",
     "count": 2,
     "uniques": 1
   },
@@ -42,20 +54,8 @@
     "uniques": 1
   },
   {
-    "path": "/AgentToolkit/altk-boost/blob/main/altk/pre_llm/spotlight/spotlight.py",
-    "title": "/blob/main/altk/pre_llm/spotlight/spotlight.py",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/AgentToolkit/altk-boost/blob/main/docs/concepts/components/tool-enrichment.md",
     "title": "/blob/main/docs/concepts/components/tool-enrichment.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/AgentToolkit/altk-boost/blob/main/docs/concepts/lifecycle.md",
-    "title": "/blob/main/docs/concepts/lifecycle.md",
     "count": 1,
     "uniques": 1
   }
