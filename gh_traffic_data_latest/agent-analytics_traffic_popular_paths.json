@@ -6,12 +6,6 @@
     "uniques": 2
   },
   {
-    "path": "/AgentToolkit/agent-mentor",
-    "title": "Overview",
-    "count": 3,
-    "uniques": 1
-  },
-  {
     "path": "/AgentToolkit/agent-mentor/blob/main/common/README.md",
     "title": "/blob/main/common/README.md",
     "count": 2,
@@ -56,6 +50,12 @@
   {
     "path": "/AgentToolkit/agent-mentor/tree/main/backend/src/agent_analytics/runtime",
     "title": "/tree/main/backend/src/agent_analytics/runtime",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/agent-mentor/tree/main/src/analytics/plugins/semantic-feature-analysis/trace_analyzer",
+    "title": "/tree/main/src/analytics/plugins/semantic-feature-analysis/trace_analyzer",
     "count": 1,
     "uniques": 1
   }
