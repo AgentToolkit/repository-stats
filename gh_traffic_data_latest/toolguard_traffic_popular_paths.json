@@ -2,18 +2,24 @@
   {
     "path": "/AgentToolkit/toolguard",
     "title": "Overview",
-    "count": 37,
-    "uniques": 23
+    "count": 44,
+    "uniques": 28
   },
   {
     "path": "/AgentToolkit/toolguard/issues",
     "title": "/issues",
-    "count": 2,
-    "uniques": 1
+    "count": 3,
+    "uniques": 2
   },
   {
     "path": "/AgentToolkit/toolguard/blob/main/docs/gen_spec_v2_usage.md",
     "title": "/blob/main/docs/gen_spec_v2_usage.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AgentToolkit/toolguard/issues/15",
+    "title": "/issues/15",
     "count": 1,
     "uniques": 1
   },
