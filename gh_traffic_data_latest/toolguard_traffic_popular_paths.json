@@ -2,7 +2,7 @@
   {
     "path": "/AgentToolkit/toolguard",
     "title": "Overview",
-    "count": 44,
+    "count": 46,
     "uniques": 28
   },
   {
@@ -10,12 +10,6 @@
     "title": "/issues",
     "count": 3,
     "uniques": 2
-  },
-  {
-    "path": "/AgentToolkit/toolguard/blob/main/docs/gen_spec_v2_usage.md",
-    "title": "/blob/main/docs/gen_spec_v2_usage.md",
-    "count": 1,
-    "uniques": 1
   },
   {
     "path": "/AgentToolkit/toolguard/issues/15",
