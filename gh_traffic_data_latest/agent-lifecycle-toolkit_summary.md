@@ -1,28 +1,28 @@
 # GitHub Traffic Data Summary
 
-**Retrieved:** 2026-12-18 04:25:54 UTC
+**Retrieved:** 2026-12-19 04:19:59 UTC
 **Data Period:** Last 14 days (as of retrieval time)
 
 ---
 
 ## Page Views
 
-- **Total Views:** 107
-- **Total Unique Visitors:** 57
+- **Total Views:** 113
+- **Total Unique Visitors:** 60
 - **Days Tracked:** 14
 - **Peak Day:** 2026-12-14T00:00:00Z (23 views)
 
 ## Repository Clones
 
-- **Total Clones:** 418
-- **Total Unique Cloners:** 195
+- **Total Clones:** 416
+- **Total Unique Cloners:** 190
 - **Days Tracked:** 14
 - **Peak Day:** 2026-12-10T00:00:00Z (127 clones)
 
 ## Popular Paths
 
 1. `/AgentToolkit/altk-boost` - Overview
-   - Views: 18 | Uniques: 14
+   - Views: 19 | Uniques: 14
 2. `/AgentToolkit/altk-boost/tree/main` - /tree/main
    - Views: 14 | Uniques: 7
 3. `/AgentToolkit/altk-boost/discussions/122` - /discussions/122
@@ -45,13 +45,13 @@
 ## Popular Referrers
 
 1. `github.com`
-   - Views: 6 | Uniques: 2
+   - Views: 7 | Uniques: 3
 2. `Google`
    - Views: 4 | Uniques: 4
 3. `agenttoolkit.github.io`
    - Views: 4 | Uniques: 3
-4. `overleaf.com`
+4. `research.ibm.com`
+   - Views: 3 | Uniques: 2
+5. `overleaf.com`
    - Views: 2 | Uniques: 1
-5. `research.ibm.com`
-   - Views: 1 | Uniques: 1
 
