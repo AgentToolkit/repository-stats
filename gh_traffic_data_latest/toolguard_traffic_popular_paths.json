@@ -2,14 +2,14 @@
   {
     "path": "/AgentToolkit/toolguard",
     "title": "Overview",
-    "count": 43,
-    "uniques": 25
+    "count": 42,
+    "uniques": 24
   },
   {
     "path": "/AgentToolkit/toolguard/issues",
     "title": "/issues",
-    "count": 3,
-    "uniques": 2
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/AgentToolkit/toolguard/issues/15",
@@ -20,12 +20,6 @@
   {
     "path": "/AgentToolkit/toolguard/issues/20",
     "title": "/issues/20",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/AgentToolkit/toolguard/issues/4",
-    "title": "/issues/4",
     "count": 1,
     "uniques": 1
   }
