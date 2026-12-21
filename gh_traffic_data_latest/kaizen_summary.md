@@ -1,28 +1,28 @@
 # GitHub Traffic Data Summary
 
-**Retrieved:** 2026-12-20 04:01:00 UTC
+**Retrieved:** 2026-12-21 04:33:35 UTC
 **Data Period:** Last 14 days (as of retrieval time)
 
 ---
 
 ## Page Views
 
-- **Total Views:** 268
-- **Total Unique Visitors:** 107
+- **Total Views:** 271
+- **Total Unique Visitors:** 110
 - **Days Tracked:** 14
 - **Peak Day:** 2026-12-15T00:00:00Z (55 views)
 
 ## Repository Clones
 
-- **Total Clones:** 3,427
-- **Total Unique Cloners:** 608
+- **Total Clones:** 3,463
+- **Total Unique Cloners:** 611
 - **Days Tracked:** 14
 - **Peak Day:** 2026-12-18T00:00:00Z (990 clones)
 
 ## Popular Paths
 
 1. `/AgentToolkit/altk-evolve` - Overview
-   - Views: 125 | Uniques: 74
+   - Views: 128 | Uniques: 77
 2. `/AgentToolkit/altk-evolve/pulls` - /pulls
    - Views: 20 | Uniques: 5
 3. `/AgentToolkit/altk-evolve/pull/503` - /pull/503
@@ -45,21 +45,23 @@
 ## Popular Referrers
 
 1. `Google`
-   - Views: 16 | Uniques: 15
-2. `github.com`
-   - Views: 10 | Uniques: 7
-3. `Bing`
+   - Views: 18 | Uniques: 16
+2. `Bing`
    - Views: 10 | Uniques: 5
-4. `agenttoolkit.github.io`
+3. `agenttoolkit.github.io`
    - Views: 7 | Uniques: 4
+4. `github.com`
+   - Views: 6 | Uniques: 5
 5. `ibm.com`
    - Views: 6 | Uniques: 4
 6. `huggingface.co`
    - Views: 2 | Uniques: 2
 7. `mcn729760vbw.feishu.cn`
    - Views: 2 | Uniques: 1
-8. `teams.public.onecdn.static.microsoft`
+8. `markdownlivepreview.com`
    - Views: 1 | Uniques: 1
-9. `youtube.com`
+9. `teams.public.onecdn.static.microsoft`
+   - Views: 1 | Uniques: 1
+10. `youtube.com`
    - Views: 1 | Uniques: 1
 
