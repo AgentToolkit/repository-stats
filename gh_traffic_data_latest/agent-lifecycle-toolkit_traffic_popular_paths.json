@@ -2,8 +2,8 @@
   {
     "path": "/AgentToolkit/altk-boost",
     "title": "Overview",
-    "count": 18,
-    "uniques": 16
+    "count": 19,
+    "uniques": 17
   },
   {
     "path": "/AgentToolkit/altk-boost/tree/main",
@@ -24,12 +24,6 @@
     "uniques": 3
   },
   {
-    "path": "/AgentToolkit/altk-boost/blob/main/CHANGELOG.md",
-    "title": "/blob/main/CHANGELOG.md",
-    "count": 4,
-    "uniques": 4
-  },
-  {
     "path": "/AgentToolkit/altk-boost/discussions",
     "title": "/discussions",
     "count": 4,
@@ -40,6 +34,12 @@
     "title": "/tree/main/altk/post_tool/silent_review",
     "count": 4,
     "uniques": 2
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/CHANGELOG.md",
+    "title": "/blob/main/CHANGELOG.md",
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/AgentToolkit/altk-boost/commit/4672cd2ac3e624ecab0814a3b0ca9676c89214e8",
