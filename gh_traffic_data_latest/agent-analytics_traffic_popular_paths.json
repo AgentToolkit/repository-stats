@@ -2,18 +2,12 @@
   {
     "path": "/AgentToolkit/agent-mentor",
     "title": "Overview",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
   },
   {
-    "path": "/AgentToolkit/agent-mentor/tree/main",
-    "title": "/tree/main",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "path": "/AgentToolkit/agent-mentor/tree/main/backend/src/agent_analytics/runtime",
-    "title": "/tree/main/backend/src/agent_analytics/runtime",
+    "path": "/AgentToolkit/agent-mentor/tree/main/src/analytics/plugins/semantic-feature-analysis",
+    "title": "/tree/main/src/analytics/plugins/semantic-feature-analysis",
     "count": 1,
     "uniques": 1
   }
