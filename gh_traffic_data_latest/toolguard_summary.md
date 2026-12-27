@@ -1,28 +1,28 @@
 # GitHub Traffic Data Summary
 
-**Retrieved:** 2026-12-26 04:59:04 UTC
+**Retrieved:** 2026-12-27 04:48:16 UTC
 **Data Period:** Last 14 days (as of retrieval time)
 
 ---
 
 ## Page Views
 
-- **Total Views:** 45
-- **Total Unique Visitors:** 23
+- **Total Views:** 43
+- **Total Unique Visitors:** 22
 - **Days Tracked:** 14
 - **Peak Day:** 2026-12-21T00:00:00Z (9 views)
 
 ## Repository Clones
 
-- **Total Clones:** 100
-- **Total Unique Cloners:** 78
+- **Total Clones:** 105
+- **Total Unique Cloners:** 83
 - **Days Tracked:** 14
 - **Peak Day:** 2026-12-15T00:00:00Z (15 clones)
 
 ## Popular Paths
 
 1. `/AgentToolkit/toolguard` - Overview
-   - Views: 41 | Uniques: 22
+   - Views: 39 | Uniques: 21
 2. `/AgentToolkit/toolguard/blob/main/src/toolguard/runtime/runtime.py` - /blob/main/src/toolguard/runtime/runtime.py
    - Views: 1 | Uniques: 1
 3. `/AgentToolkit/toolguard/issues` - /issues
@@ -35,11 +35,11 @@
 ## Popular Referrers
 
 1. `chatgpt.com`
-   - Views: 14 | Uniques: 4
+   - Views: 13 | Uniques: 3
 2. `teams.public.onecdn.static.microsoft`
    - Views: 6 | Uniques: 5
 3. `Google`
-   - Views: 3 | Uniques: 3
+   - Views: 2 | Uniques: 2
 4. `linkedin.com`
    - Views: 1 | Uniques: 1
 

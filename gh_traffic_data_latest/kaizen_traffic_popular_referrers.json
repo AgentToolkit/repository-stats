@@ -6,8 +6,8 @@
   },
   {
     "referrer": "github.com",
-    "count": 8,
-    "uniques": 7
+    "count": 7,
+    "uniques": 6
   },
   {
     "referrer": "ibm.com",
@@ -15,9 +15,9 @@
     "uniques": 4
   },
   {
-    "referrer": "agenttoolkit.github.io",
+    "referrer": "teams.public.onecdn.static.microsoft",
     "count": 4,
-    "uniques": 4
+    "uniques": 3
   },
   {
     "referrer": "huggingface.co",
@@ -30,9 +30,9 @@
     "uniques": 1
   },
   {
-    "referrer": "teams.public.onecdn.static.microsoft",
+    "referrer": "agenttoolkit.github.io",
     "count": 3,
-    "uniques": 2
+    "uniques": 3
   },
   {
     "referrer": "github.ibm.com",
