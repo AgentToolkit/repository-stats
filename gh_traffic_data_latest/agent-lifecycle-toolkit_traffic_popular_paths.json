@@ -18,12 +18,6 @@
     "uniques": 3
   },
   {
-    "path": "/AgentToolkit/altk-boost/blob/main/CHANGELOG.md",
-    "title": "/blob/main/CHANGELOG.md",
-    "count": 5,
-    "uniques": 5
-  },
-  {
     "path": "/AgentToolkit/altk-boost/issues",
     "title": "/issues",
     "count": 4,
@@ -33,6 +27,18 @@
     "path": "/AgentToolkit/altk-boost/discussions",
     "title": "/discussions",
     "count": 4,
+    "uniques": 3
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/CHANGELOG.md",
+    "title": "/blob/main/CHANGELOG.md",
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/blob/main/CODE_OF_CONDUCT.md",
+    "title": "/blob/main/CODE_OF_CONDUCT.md",
+    "count": 3,
     "uniques": 3
   },
   {
@@ -50,12 +56,6 @@
   {
     "path": "/AgentToolkit/altk-boost/pull/87",
     "title": "/pull/87",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/agenttoolkit/altk-boost",
-    "title": "Overview",
     "count": 3,
     "uniques": 3
   }
