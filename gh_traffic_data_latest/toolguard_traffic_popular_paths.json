@@ -2,24 +2,12 @@
   {
     "path": "/AgentToolkit/toolguard",
     "title": "Overview",
-    "count": 39,
-    "uniques": 21
+    "count": 34,
+    "uniques": 17
   },
   {
     "path": "/AgentToolkit/toolguard/blob/main/src/toolguard/runtime/runtime.py",
     "title": "/blob/main/src/toolguard/runtime/runtime.py",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/AgentToolkit/toolguard/issues",
-    "title": "/issues",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/AgentToolkit/toolguard/issues/15",
-    "title": "/issues/15",
     "count": 1,
     "uniques": 1
   },

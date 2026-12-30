@@ -1,10 +1,5 @@
 [
   {
-    "referrer": "github.com",
-    "count": 3,
-    "uniques": 2
-  },
-  {
     "referrer": "research.ibm.com",
     "count": 3,
     "uniques": 2
@@ -13,5 +8,10 @@
     "referrer": "Google",
     "count": 2,
     "uniques": 2
+  },
+  {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
   }
 ]
