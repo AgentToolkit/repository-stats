@@ -2,8 +2,32 @@
   {
     "path": "/AgentToolkit/altk-boost",
     "title": "Overview",
-    "count": 17,
-    "uniques": 15
+    "count": 16,
+    "uniques": 14
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/issues/39",
+    "title": "/issues/39",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/issues/47",
+    "title": "/issues/47",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/issues/48",
+    "title": "/issues/48",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/issues/59",
+    "title": "/issues/59",
+    "count": 4,
+    "uniques": 4
   },
   {
     "path": "/AgentToolkit/altk-boost/blob/main/CHANGELOG.md",
@@ -18,45 +42,21 @@
     "uniques": 3
   },
   {
-    "path": "/AgentToolkit/altk-boost/issues/39",
-    "title": "/issues/39",
+    "path": "/AgentToolkit/altk-boost/issues/115",
+    "title": "/issues/115",
     "count": 3,
     "uniques": 3
   },
   {
-    "path": "/AgentToolkit/altk-boost/issues/47",
-    "title": "/issues/47",
+    "path": "/AgentToolkit/altk-boost/issues/118",
+    "title": "/issues/118",
     "count": 3,
     "uniques": 3
   },
   {
-    "path": "/AgentToolkit/altk-boost/issues/48",
-    "title": "/issues/48",
+    "path": "/AgentToolkit/altk-boost/issues/119",
+    "title": "/issues/119",
     "count": 3,
     "uniques": 3
-  },
-  {
-    "path": "/AgentToolkit/altk-boost/issues/59",
-    "title": "/issues/59",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/AgentToolkit/altk-boost/issues/91",
-    "title": "/issues/91",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/AgentToolkit/altk-boost/pull/87",
-    "title": "/pull/87",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/AgentToolkit/altk-boost/blob/main/CONTRIBUTING.md",
-    "title": "/blob/main/CONTRIBUTING.md",
-    "count": 2,
-    "uniques": 2
   }
 ]
