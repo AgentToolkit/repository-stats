@@ -2,18 +2,12 @@
   {
     "path": "/AgentToolkit/altk-boost",
     "title": "Overview",
-    "count": 15,
-    "uniques": 13
+    "count": 17,
+    "uniques": 14
   },
   {
     "path": "/AgentToolkit/altk-boost/issues/39",
     "title": "/issues/39",
-    "count": 5,
-    "uniques": 5
-  },
-  {
-    "path": "/AgentToolkit/altk-boost/issues/47",
-    "title": "/issues/47",
     "count": 5,
     "uniques": 5
   },
@@ -56,6 +50,12 @@
   {
     "path": "/AgentToolkit/altk-boost/issues/43",
     "title": "/issues/43",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "path": "/AgentToolkit/altk-boost/issues/46",
+    "title": "/issues/46",
     "count": 4,
     "uniques": 4
   }
